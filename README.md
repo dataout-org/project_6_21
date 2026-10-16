@@ -111,7 +111,7 @@ An example of a record from the CSV file:
 
 **References**
 
-[^1]: Using Linked Data for Monitoring Administrative Persecution Targeting LGBTQIA+ Expression. Nesterov, A., Katsuba, S. (2026) Posters, Demos, Blue Sky, and Tutorials at SEMANTiCS 2026, Sep 2026, Ghent, Belgium. To be published.
+[^1]: A. Nesterov and S. Katsuba, "Using Linked Data for Monitoring Administrative Persecution Targeting LGBTQIA+ Expression" in Posters, Demos, Blue Sky, and Tutorials at SEMANTiCS 2026, Ghent, Belgium, Sep. 2026. \[Online\]. Available: [https://ceur-ws.org/Vol-4293/paper43.pdf](https://ceur-ws.org/Vol-4293/paper43.pdf)
 [^2]: Citizens’ Watch and Sphere Foundation, Judicial harassment against LGBT+ under ‘propaganda’ law in Russia, Online, 2024. URL: [https://spherequeer.org/judicial-harassment/](https://spherequeer.org/judicial-harassment/).
 [^3]: S. Katsuba, Russian “Gay Propaganda Law”: A Comprehensive Qualitative Analysis of the Legislation and Case Law, Problems of Post-Communism 73 (2026) 138–151. [doi:10.1080/10758216.2025.2487577](https://doi.org/10.1080/10758216.2025.2487577).
 [^4]: [https://www.consultant.ru](https://www.consultant.ru)
